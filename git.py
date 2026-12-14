@@ -4,6 +4,6 @@ for i in range(2,num+1):
         print(i)
         break
 if num==i:
-    print(i,"is a prime number")
+    print(num,"is a prime number")
 else:
-    print(i,"is not a prime number")
+    print(num,"is not a prime number")
