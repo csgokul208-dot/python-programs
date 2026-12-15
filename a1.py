@@ -1,8 +1,8 @@
-'''num=int(input("ENTER A NUMBER"))
+num=int(input("ENTER A NUMBER"))
 sum=0
 for i in range(1,num+1):
     sum+=i
-print(sum)'''
+print(sum)
 
 num=int(input("ENTER A NUMBER"))
 even=0
